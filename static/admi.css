@@ -1,0 +1,97 @@
+/* Modal Content/Box */
+.modal-content {
+    background-color: #020202;
+    margin: 5px auto;
+    /* 15% from the top and centered */
+    border: 1px solid #ff7200;
+    width: 80%;
+    /* Could be more or less, depending on screen size */
+}
+
+.avatar {
+    width: 15%;
+    height: 15%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #eee6e6;
+}
+
+/* The Close Button */
+.close {
+    /* Position it in the top right corner outside of the modal */
+    position: absolute;
+    right: 25px;
+    top: 0;
+    color: #f5eded;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+
+
+/* Add Zoom Animation */
+.animate {
+    -webkit-animation: animatezoom 0.6s;
+    animation: animatezoom 0.6s
+}
+
+.container {
+    flex-direction: column;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    color: #fff;
+}
+
+.container input[type="text"],
+.container input[type="password"] {
+    width: 100%;
+    max-width: 280px;
+    padding: 16px;
+    margin: 8px 0 20px 0;
+    border: 1px solid #ff7200;
+    box-sizing: border-box;
+    gap: 2px;
+    text-align: center;
+
+
+
+}
+
+.container button[type="submit"] {
+    width: 100%;
+    max-width: 280px;
+    padding: 14px 20px;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+
+.imgcontainer {
+    text-align: center;
+    margin: 24px 0 12px 0;
+
+}
+
+
+
+@-webkit-keyframes animatezoom {
+    from {
+        -webkit-transform: scale(0)
+    }
+
+    to {
+        -webkit-transform: scale(1)
+    }
+}
+
+@keyframes animatezoom {
+    from {
+        transform: scale(0)
+    }
+
+    to {
+        transform: scale(1)
+    }
+}

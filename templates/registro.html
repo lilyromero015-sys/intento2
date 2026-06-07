@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="/static/procesos.js"></script>
+    <link rel="stylesheet" href="/static/registro.css">
+    <link rel="stylesheet" href={{url_for('static', filename='estilos.css' )}}>
+</head>
+
+<body class="b2">
+
+    <div class="main">
+        <div class="navbar">
+
+            <div class="icono">
+                <h2 class="logo">Regístrate</h2>
+            </div>
+
+
+
+
+            <div class="MENU">
+                <ul>
+
+                    <li><a href="/">INICIO</a> </li>
+                    <li><a href="/SERVICIOS">SERVICIOS</a> </li>
+                    <li><a href="/DISEÑO">DISEÑOS</a> </li>
+                    <li><a href="/CONTACTO">CONTACTO</a></li>
+                    <li><a href="/admi">ADMINISTRADOR</a></li>
+                </ul>
+            </div>
+
+            <div class="busqueda">
+                <input type="busqueda" name="" placeholder="">
+                <a href="#"><button class="btn">busqueda</button></a>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="registro1">
+        <h1>Accede a experiencias exclusivas</h1>
+        <p class="registro2">Únete hoy y recibe acceso VIP a promociones,
+            bebidas exclusivas y experiencias diseñadas <br>para verdaderos amantes del buen licor.
+        </p>
+
+
+        <form action="agregar" method="post">
+            <label for=""> digite su Nombre completo</label>
+            <input type="text" id="nombre_completo" name="nombre_completo" required>
+            <label for="">digite su correo</label>
+            <input type="email" name="correo" id="correo" name="correo" required>
+            <label for="">ingrese su contrsañena nueva</label>
+            <input type="password" name="contraseña" id="contraseña" required>
+            <label for="confirmar">confirmar contraseña</label>
+            <input type="password" name="confirmar" id="confirmar" required>
+
+
+            <button type="submit">ingrsar a vip</button>
+
+
+
+        </form>
+    </div>
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/estilos.css">
+    <link rel="stylesheet" href="/static/admi.css">
+    <script src="/static/procesos.js"></script>
+</head>
+
+<body>
+    <div class="main">
+
+        <div class="navbar">
+
+            <div class="icono">
+                <h2 class="logo">lily Store</h2>
+            </div>
+
+
+
+            <div class="MENU">
+                <ul>
+
+                    <li><a href="/">INICIO</a> </li>
+                    <li><a href="/acerca">NOSOTROS</a> </li>
+                    <li><a href="/SERVICIOS">SERVICIOS</a> </li>
+                    <li><a href="/DISEÑO">DISEÑOS</a> </li>
+                    <li><a href="/CONTACTO">CONTACTO</a></li>
+                </ul>
+            </div>
+
+
+        </div>
+    </div>
+
+
+
+    <div class="cuadro">
+
+        <form class="modal-content animate" action="/login" method="post">
+            <div class="imgcontainer">
+                <img src="/static/iagenes/FOTOMIA1.jpeg" alt="Avatar" class="avatar">
+            </div>
+
+            <div class="container">
+                <label for="uname"><b>Usuario</b></label>
+                <input type="text" placeholder="Enter Username" name="uname" required>
+
+                <label for="psw"><b>contraseña</b></label>
+                <input type="password" placeholder="Enter Password" name="psw" required>
+
+                <a href="/ingresar"><button type="submit">Ingresar</button></a>
+            </div>
+
+            <div class="container" style="background-color:#686363">
+                <button type="button" onclick="document.getElementById('id01').style.display='none'"
+                    class="cancelbtn">Cancelar</button>
+                <span class="psw">olvido su <a href="#">contraseña</a></span>
+            </div>
+        </form>
+    </div>
+
+
+
+
+
+    <script>
+        // Get the modal
+        var modal = document.getElementById('id01');
+
+        // When the user clicks anywhere outside of the modal, close it
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
